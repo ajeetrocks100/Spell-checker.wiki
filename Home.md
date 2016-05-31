@@ -8,8 +8,12 @@ LIMITATION of Predictive spell checker only checks the spelling of the query, it
 ![](https://github.com/ajeetrocks100/Spell-checker/blob/master/sugg.jpg)
 
 Parse 20,000 words dictionary within 3 seconds that too 3 times.
-![](https://github.com/ajeetrocks100/Spell-checker/blob/master/13102682_691626377641887_2033708156643665774_n.jpg)
+
+![](https://github.com/ajeetrocks100/Spell-checker/blob/master/suggq.jpg)
 
 If word turn out to be wrong! 
-![](https://github.com/ajeetrocks100/Spell-checker/blob/master/main-qimg-1383d7bdc9d1f9774e0deb8008f518f8.png)
+
+![](https://github.com/ajeetrocks100/Spell-checker/blob/master/13102682_691626377641887_2033708156643665774_n.jpg)
+
 Spell checker in action.
+![](https://github.com/ajeetrocks100/Spell-checker/blob/master/main-qimg-1383d7bdc9d1f9774e0deb8008f518f8.png)
