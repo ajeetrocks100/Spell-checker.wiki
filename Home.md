@@ -17,3 +17,6 @@ If word turn out to be wrong!
 
 Spell checker in action.
 ![](https://github.com/ajeetrocks100/Spell-checker/blob/master/main-qimg-1383d7bdc9d1f9774e0deb8008f518f8.png)
+
+Sequence diagram from SRS document (Already available)
+![](https://github.com/ajeetrocks100/Spell-checker/blob/master/sugg1.jpg)
