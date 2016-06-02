@@ -11,7 +11,7 @@ LIMITATION of Predictive spell checker only checks the spelling of the query, it
 
 Parse 20,000 words dictionary within 3 seconds that too 3 times.
 
-![](https://github.com/ajeetrocks100/Spell-checker/blob/master/suggq.jpg)
+![](https://github.com/ajeetrocks100/Spell-checker/blob/master/images/4.png)
 
 If word turn out to be wrong! 
 
