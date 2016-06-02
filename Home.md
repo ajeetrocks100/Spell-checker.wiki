@@ -11,14 +11,14 @@ LIMITATION of Predictive spell checker only checks the spelling of the query, it
 
 Parse 20,000 words dictionary within 3 seconds that too 3 times.
 
-![](https://github.com/ajeetrocks100/Spell-checker/blob/master/images/4.png)
+![](https://github.com/ajeetrocks100/Spell-checker/blob/master/images/5.jpg)
 
 If word turn out to be wrong! 
 
 ![](https://github.com/ajeetrocks100/Spell-checker/blob/master/images/3.bmp)
 
 Spell checker in action.
-![](https://github.com/ajeetrocks100/Spell-checker/blob/master/images/5.jpg)
+![](https://github.com/ajeetrocks100/Spell-checker/blob/master/images/4.png)
 
 Sequence diagram from SRS document (Already available)
 ![](https://github.com/ajeetrocks100/Spell-checker/blob/master/images/6.jpg)
